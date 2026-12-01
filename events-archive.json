@@ -5807,6 +5807,46 @@
    "time": "21:00:00",
    "url": "https://www.ticketweb.com/event/anuheas-grateful-grooving-thanksgiving-blue-note-hawaii-tickets/14294684",
    "type": "concert"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Panthers vs Buccaneers",
+   "date": "2026-11-30",
+   "time": "15:15",
+   "url": "https://lahainacannerymall.com/event/panthers-vs-buccaneers/",
+   "type": "community"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Open Mic Night",
+   "date": "2026-11-30",
+   "time": "19:00",
+   "url": "https://hulas.com/event/open-mic-night-2/2026-11-30/",
+   "type": "concert"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "JO Koy: Koy Meets World Tour",
+   "date": "2026-11-30",
+   "time": "19:00",
+   "url": "https://mauiarts.org/show-details/jo-koy-koy-meets-world-tour",
+   "type": "arts"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Mike Lewis Big Band",
+   "date": "2026-11-30",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/mike-lewis-big-band-blue-note-hawaii-tickets/14919113",
+   "type": "concert"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Book of Mormon",
+   "date": "2026-11-30",
+   "time": "19:30",
+   "url": "https://broadwayinhawaii.com",
+   "type": "arts"
   }
  ]
 }
