@@ -5847,6 +5847,78 @@
    "time": "19:30",
    "url": "https://broadwayinhawaii.com",
    "type": "arts"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Mark Da Shark",
+   "date": "2026-12-01",
+   "time": "08:00",
+   "url": "https://lahainacannerymall.com/event/mark-da-shark/",
+   "type": "concert"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Ocean Tones Collective",
+   "date": "2026-12-01",
+   "time": "08:00",
+   "url": "https://lahainacannerymall.com/event/ocean-tones-collective/",
+   "type": "community"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Forest Bird Hike",
+   "date": "2026-12-01",
+   "time": "09:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=138296",
+   "type": "community"
+  },
+  {
+   "venue": "Kaloko-Honokōhau National Historical Park",
+   "title": "Fish and ʻŌpae Trap Making with Uncle Pomai",
+   "date": "2026-12-01",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=146515",
+   "type": "community"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "World AIDS Day",
+   "date": "2026-12-01",
+   "time": "14:00",
+   "url": "https://proartsmaui.org/event/world-aids-day-dec-1-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "vein at KAKAʻAKO: Ladies Night",
+   "date": "2026-12-01",
+   "time": "16:30",
+   "url": "https://saltatkakaako.com/event/vein-at-kaka%ca%bbako-ladies-night/2026-12-01/",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Trivia Tuesdays at Village Beer",
+   "date": "2026-12-01",
+   "time": "19:00",
+   "url": "https://saltatkakaako.com/event/trivia-tuesdays-at-village-beer/2026-12-01/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Local Comedy Showcase - Mele KalikiHAHA",
+   "date": "2026-12-01",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/local-comedy-showcase-blue-note-hawaii-tickets/14429914",
+   "type": "concert"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Book of Mormon",
+   "date": "2026-12-01",
+   "time": "19:30",
+   "url": "https://broadwayinhawaii.com",
+   "type": "arts"
   }
  ]
 }
