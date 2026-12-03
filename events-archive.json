@@ -5919,6 +5919,110 @@
    "time": "19:30",
    "url": "https://broadwayinhawaii.com",
    "type": "arts"
+  },
+  {
+   "venue": "Hawaii Theatre Center",
+   "title": "Cheryl Porter Diva: A Concert With The Kamehameha Schools Choir And Live Quartet",
+   "date": "2026-12-02",
+   "time": "",
+   "url": "https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000Fg1FGMAZ",
+   "type": "arts"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Sunburn",
+   "date": "2026-12-02",
+   "time": "08:00",
+   "url": "https://lahainacannerymall.com/event/sunburn/",
+   "type": "concert"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Forest Bird Hike",
+   "date": "2026-12-02",
+   "time": "09:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=138297",
+   "type": "community"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Earn a $50 Flipside Award for every $175",
+   "date": "2026-12-02",
+   "time": "10:00",
+   "url": "https://www.queensmarketplace.com/event/earn-a-50-flipside-award-for-every-175/2026-12-02/",
+   "type": "community"
+  },
+  {
+   "venue": "Puʻukoholā Heiau National Historic Site",
+   "title": "Cultural Demonstration - Hulu Ali'i (Chiefly Featherwork)",
+   "date": "2026-12-02",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=107430",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "vein at KAKAʻAKO: Booze & Bros.",
+   "date": "2026-12-02",
+   "time": "16:30",
+   "url": "https://saltatkakaako.com/event/vein-at-kaka%ca%bbako-booze-bros/2026-12-02/",
+   "type": "community"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Hunger Games: Sunrise on the Reaping",
+   "date": "2026-12-02",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/hunger-games-sunrise-on-the-reaping-2026-12-02-17-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Aloha Wailea Luau",
+   "date": "2026-12-02",
+   "time": "17:30",
+   "url": "https://www.alohawailealuau.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Kings’ Shops",
+   "title": "Hula & Cultural Demonstrations 2026",
+   "date": "2026-12-02",
+   "time": "17:30",
+   "url": "https://kingsshops.com/event/hula-and-cultural-demonstrations-2026/",
+   "type": "community"
+  },
+  {
+   "venue": "UH Hilo Performing Arts Center",
+   "title": "UH Hilo Music: Winter Concert",
+   "date": "2026-12-02",
+   "time": "19:00",
+   "url": "https://hilo.hawaii.edu/news/view/17564",
+   "type": "arts"
+  },
+  {
+   "venue": "Orvis Auditorium",
+   "title": "Composer’s Symposium",
+   "date": "2026-12-02",
+   "time": "19:30",
+   "url": "https://manoa.hawaii.edu/music/event/composers-symposium-2-2/",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Pitch Dart Club",
+   "date": "2026-12-02",
+   "time": "19:30",
+   "url": "https://saltatkakaako.com/event/pitch-dart-club/2026-12-02/",
+   "type": "community"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Book of Mormon",
+   "date": "2026-12-02",
+   "time": "19:30",
+   "url": "https://broadwayinhawaii.com",
+   "type": "arts"
   }
  ]
 }
