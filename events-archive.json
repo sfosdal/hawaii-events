@@ -6257,6 +6257,14 @@
    "type": "concert"
   },
   {
+   "venue": "Waikiki Shell",
+   "title": "Iration",
+   "date": "2026-12-04",
+   "time": "18:00:00",
+   "url": "https://www.ticketmaster.com/iration-honolulu-hawaii-12-04-2026/event/0A006518071612F0",
+   "type": "concert"
+  },
+  {
    "venue": "Blue Note Hawaii",
    "title": "Josh Tatofi",
    "date": "2026-12-04",
@@ -6326,6 +6334,14 @@
    "date": "2026-12-04",
    "time": "19:30",
    "url": "https://proartsmaui.org/event/makahiki-dec-4-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "The Book of Mormon (Touring)",
+   "date": "2026-12-04",
+   "time": "19:30:00",
+   "url": "https://www.ticketmaster.com/the-book-of-mormon-touring-honolulu-hawaii-12-04-2026/event/0A00648EB7EC82CA",
    "type": "arts"
   },
   {
