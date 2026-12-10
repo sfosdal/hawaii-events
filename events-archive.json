@@ -6975,6 +6975,84 @@
    "time": "19:30",
    "url": "https://manoa.hawaii.edu/music/event/uh-chamber-groups/",
    "type": "arts"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Forest Bird Hike",
+   "date": "2026-12-09",
+   "time": "09:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=138299",
+   "type": "community"
+  },
+  {
+   "venue": "Puʻukoholā Heiau National Historic Site",
+   "title": "Cultural Demonstration - Hulu Ali'i (Chiefly Featherwork)",
+   "date": "2026-12-09",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=107430",
+   "type": "community"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "Soaring on Winter Winds",
+   "date": "2026-12-09",
+   "time": "12:15",
+   "url": "https://hilopalace.com/palace-event/soaring-on-winter-winds/",
+   "type": "arts"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "vein at KAKAʻAKO: Booze & Bros.",
+   "date": "2026-12-09",
+   "time": "16:30",
+   "url": "https://saltatkakaako.com/event/vein-at-kaka%ca%bbako-booze-bros/2026-12-09/",
+   "type": "community"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Hunger Games: Sunrise on the Reaping",
+   "date": "2026-12-09",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/hunger-games-sunrise-on-the-reaping-2026-12-09-17-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Aloha Wailea Luau",
+   "date": "2026-12-09",
+   "time": "17:30",
+   "url": "https://www.alohawailealuau.com",
+   "type": "concert"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "John Cruz Island Style Series",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "url": "https://proartsmaui.org/event/john-cruz-island-style-series-dec-9-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "Stan Sheriff Center",
+   "title": "Hawaii Rainbow Warriors Mens Basketball vs. University of Hawaii Hilo Vulcan Mens Basketball",
+   "date": "2026-12-09",
+   "time": "19:00:00",
+   "url": "https://hawaiiathletics.com/calendar",
+   "type": "sports",
+   "dateTbd": true,
+   "watch": {
+    "tv": [
+     "MW+"
+    ]
+   }
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Brother Noland",
+   "date": "2026-12-09",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/brother-noland-blue-note-hawaii-tickets/15054493",
+   "type": "concert"
   }
  ]
 }
