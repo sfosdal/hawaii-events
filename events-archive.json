@@ -470,12 +470,7 @@
    "date": "2026-10-17",
    "time": "16:30:00",
    "url": "https://hawaiiathletics.com/sports/football/schedule",
-   "type": "sports",
-   "watch": {
-    "tv": [
-     "FS1"
-    ]
-   }
+   "type": "sports"
   },
   {
    "venue": "Blue Note Hawaii",
@@ -3707,12 +3702,7 @@
    "date": "2026-11-14",
    "time": "18:00:00",
    "url": "https://hawaiiathletics.com/sports/football/schedule",
-   "type": "sports",
-   "watch": {
-    "tv": [
-     "CW"
-    ]
-   }
+   "type": "sports"
   },
   {
    "venue": "Blue Note Hawaii",
@@ -5584,12 +5574,7 @@
    "date": "2026-11-28",
    "time": "18:00:00",
    "url": "https://hawaiiathletics.com/sports/football/schedule",
-   "type": "sports",
-   "watch": {
-    "tv": [
-     "MW+"
-    ]
-   }
+   "type": "sports"
   },
   {
    "venue": "Blue Note Hawaii",
@@ -7317,6 +7302,284 @@
    "time": "21:00:00",
    "url": "https://www.ticketweb.com/event/mo-amer-blue-note-hawaii-tickets/14301394",
    "type": "arts"
+  },
+  {
+   "venue": "Da Playground",
+   "title": "House Party",
+   "date": "2026-12-12",
+   "time": "",
+   "url": "https://www.daplaygroundmaui.com/products/corbin-glover-electro-house-party",
+   "type": "concert"
+  },
+  {
+   "venue": "Blaisdell Exhibition Hall",
+   "title": "Mele Kalikimaka Marketplace - SATURDAY",
+   "date": "2026-12-12",
+   "time": "09:00:00",
+   "url": "https://www.ticketmaster.com/mele-kalikimaka-marketplace-saturday-honolulu-hawaii-12-12-2026/event/0A006574ED88D1D7",
+   "type": "community"
+  },
+  {
+   "venue": "Hawaiʻi Volcanoes National Park",
+   "title": "ʻAlalā Recovery Talk at Kahuku",
+   "date": "2026-12-12",
+   "time": "09:30",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=146952",
+   "type": "community"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "Kanikapila ma Kaiwiʻula",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "url": "https://www.bishopmuseum.org/calendar/kanikapila-ma-kaiwi%ca%bbula/",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Sunshine People Market x A Pinch of SALT",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "url": "https://saltatkakaako.com/event/sunshine-people-market-x-a-pinch-of-salt/",
+   "type": "community"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Hosmer Hike",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=147811",
+   "type": "community"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "Disneyʻs Hexed",
+   "date": "2026-12-12",
+   "time": "10:00",
+   "url": "https://www.honokaapeople.com/event-details/disneys-hexed-2026-12-12-10-00",
+   "type": "concert"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Hula Kahiko in the Park — Gallery",
+   "date": "2026-12-12",
+   "time": "10:30",
+   "url": "https://volcanoartcenter.org/ep-events/hula-kahiko-in-the-park-2/",
+   "type": "arts"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Wavvy",
+   "date": "2026-12-12",
+   "time": "11:00",
+   "url": "https://lahainacannerymall.com/event/wavvy-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Lahaina Hula Show",
+   "date": "2026-12-12",
+   "time": "13:00",
+   "url": "https://lahainacannerymall.com/event/lahaina-hula-show-7/",
+   "type": "community"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Hula’s Catamaran",
+   "date": "2026-12-12",
+   "time": "14:00",
+   "url": "https://hulas.com/event/hulas-catamaran-13/",
+   "type": "concert"
+  },
+  {
+   "venue": "Honolulu Museum of Art",
+   "title": "The Collection in Context: Spirituality & Symbolism",
+   "date": "2026-12-12",
+   "time": "14:00",
+   "url": "https://honolulumuseum.org/events/the-collection-in-context-spirituality-and-symbolism-trgv",
+   "type": "arts"
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "A Roots School Production: Superheroes",
+   "date": "2026-12-12",
+   "time": "14:00",
+   "url": "https://proartsmaui.org/event/a-roots-school-production-superheroes-dec-12-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Ka Leiali’i Serenaders",
+   "date": "2026-12-12",
+   "time": "14:00",
+   "url": "https://lahainacannerymall.com/event/ka-leialii-serenaders-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Blaisdell Concert Hall",
+   "title": "Ballet Hawaii's The Nutcracker",
+   "date": "2026-12-12",
+   "time": "16:00:00",
+   "url": "https://www.ticketmaster.com/ballet-hawaiis-the-nutcracker-honolulu-hawaii-12-12-2026/event/0A00653DB0B2EB51",
+   "type": "arts"
+  },
+  {
+   "venue": "Kahilu Theatre",
+   "title": "HOME",
+   "date": "2026-12-12",
+   "time": "17:00",
+   "url": "https://kahilu.org/events/home/",
+   "type": "arts"
+  },
+  {
+   "venue": "Honokaʻa People’s Theatre",
+   "title": "The DEATH Show",
+   "date": "2026-12-12",
+   "time": "17:00",
+   "url": "https://www.honokaapeople.com/event-details/the-death-show",
+   "type": "concert"
+  },
+  {
+   "venue": "Royal Hawaiian Center",
+   "title": "Hula Kahiko Performance",
+   "date": "2026-12-12",
+   "time": "17:30",
+   "url": "https://www.royalhawaiiancenter.com/events/hula-kahiko",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Dicarpio Band",
+   "date": "2026-12-12",
+   "time": "17:30",
+   "url": "https://lahainacannerymall.com/event/dicarpio-band-2/",
+   "type": "concert"
+  },
+  {
+   "venue": "Kings’ Shops",
+   "title": "Aloha Kalikimaka 2026",
+   "date": "2026-12-12",
+   "time": "17:30",
+   "url": "https://kingsshops.com/event/aloha-kalikimaka-2026/",
+   "type": "community"
+  },
+  {
+   "venue": "Volcano Art Center",
+   "title": "Jazz in the Forest with JP Thoma & the Jazztones",
+   "date": "2026-12-12",
+   "time": "17:30",
+   "url": "https://volcanoartcenter.org/ep-events/jazz-in-the-forest-with-jp-thoma-the-jazztones/",
+   "type": "arts"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Live Sessions @ Hula’s w/ Johnny Stahley",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "url": "https://hulas.com/event/live-music-w-johnny-stahley/2026-12-12/",
+   "type": "concert"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Special Performance ft. Hawaii Irish Dance",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "url": "https://www.queensmarketplace.com/event/special-performance-ft-hawaii-irish-dance-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "Alexander Academy Presents The Nutcracker Ballet",
+   "date": "2026-12-12",
+   "time": "18:30",
+   "url": "https://mauiarts.org/show-details/alexander-academy-presents-the-nutcracker-ballet",
+   "type": "arts"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Mo Amer",
+   "date": "2026-12-12",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/mo-amer-blue-note-hawaii-tickets/14301374",
+   "type": "arts"
+  },
+  {
+   "venue": "Mulligans on the Blue",
+   "title": "Jamie Lawrence",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "url": "https://mulligansontheblue.com/event/jamie-lawrence-4/",
+   "type": "concert"
+  },
+  {
+   "venue": "Palace Theater",
+   "title": "The Nutcracker Ballet 2026",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "url": "https://hilopalace.com/palace-event/the-nutcracker-ballet-2026/",
+   "type": "concert"
+  },
+  {
+   "venue": "Stan Sheriff Center",
+   "title": "Hawaii Rainbow Warriors Mens Basketball vs. Southeastern Louisiana Lions Mens Basketball",
+   "date": "2026-12-12",
+   "time": "19:00:00",
+   "url": "https://hawaiiathletics.com/calendar",
+   "type": "sports",
+   "dateTbd": true,
+   "watch": {
+    "tv": [
+     "MW+"
+    ]
+   }
+  },
+  {
+   "venue": "ProArts Playhouse",
+   "title": "Makali’i Rising",
+   "date": "2026-12-12",
+   "time": "19:30",
+   "url": "https://proartsmaui.org/event/makahiki-dec-12-2026/",
+   "type": "arts"
+  },
+  {
+   "venue": "Maui Arts & Cultural Center",
+   "title": "Jiaoying Summers",
+   "date": "2026-12-12",
+   "time": "19:30",
+   "url": "https://mauiarts.org/show-details/jiaoying-summers",
+   "type": "arts"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Locker Room: UNWRAPPED",
+   "date": "2026-12-12",
+   "time": "21:00",
+   "url": "https://hulas.com/event/locker-room/",
+   "type": "concert"
+  },
+  {
+   "venue": "The Republik",
+   "title": "Emo Nite - Ages 18+",
+   "date": "2026-12-12",
+   "time": "21:00:00",
+   "url": "http://jointherepublik.com",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Mo Amer",
+   "date": "2026-12-12",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/mo-amer-blue-note-hawaii-tickets/14301384",
+   "type": "arts"
+  },
+  {
+   "venue": "HB Social Club",
+   "title": "kill the noise",
+   "date": "2026-12-12",
+   "time": "22:00",
+   "url": "https://hbsocialclub.com/event/kill-the-noise/",
+   "type": "concert"
   }
  ]
 }
