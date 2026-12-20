@@ -1,0 +1,12 @@
+site/events.json
+site/events.ics
+site/events-*.ics
+site/team-*.ics
+site/teams.ics
+.DS_Store
+.env
+site/teams.json
+site/marks/opp/
+events-archive.json
+.cache/
+failures.json
