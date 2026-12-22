@@ -8697,6 +8697,46 @@
    "time": "21:00:00",
    "url": "https://www.ticketweb.com/event/chico-bean-blue-note-hawaii-tickets/14881893",
    "type": "arts"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Light The World: Giving Machine Pop-Up",
+   "date": "2026-12-21",
+   "time": "",
+   "url": "https://www.queensmarketplace.com/event/light-the-world-giving-machine-2026/2026-12-21/",
+   "type": "community"
+  },
+  {
+   "venue": "Lahaina Cannery Mall",
+   "title": "Patriots vs Chiefs",
+   "date": "2026-12-21",
+   "time": "15:15",
+   "url": "https://lahainacannerymall.com/event/patriots-vs-chiefs-2/",
+   "type": "community"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Sketch the Moon in the Park After Dark",
+   "date": "2026-12-21",
+   "time": "18:30",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=148319",
+   "type": "community"
+  },
+  {
+   "venue": "Hula's Bar & Lei Stand",
+   "title": "Open Mic Night",
+   "date": "2026-12-21",
+   "time": "19:00",
+   "url": "https://hulas.com/event/open-mic-night-2/2026-12-21/",
+   "type": "concert"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Liza Treyger",
+   "date": "2026-12-21",
+   "time": "19:00:00",
+   "url": "https://www.ticketweb.com/event/liza-treyger-blue-note-hawaii-tickets/14364624",
+   "type": "arts"
   }
  ]
 }
