@@ -8737,6 +8737,100 @@
    "time": "19:00:00",
    "url": "https://www.ticketweb.com/event/liza-treyger-blue-note-hawaii-tickets/14364624",
    "type": "arts"
+  },
+  {
+   "venue": "ʻĪao Theater",
+   "title": "Kama’aina Holiday Spectacular",
+   "date": "2026-12-22",
+   "time": "",
+   "url": "https://mauionstage.thundertix.com/events/274687",
+   "type": "arts"
+  },
+  {
+   "venue": "Queens’ MarketPlace",
+   "title": "Light The World: Giving Machine Pop-Up",
+   "date": "2026-12-22",
+   "time": "",
+   "url": "https://www.queensmarketplace.com/event/light-the-world-giving-machine-2026/2026-12-22/",
+   "type": "community"
+  },
+  {
+   "venue": "Haleakalā National Park",
+   "title": "Hosmer Hike",
+   "date": "2026-12-22",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=148320",
+   "type": "community"
+  },
+  {
+   "venue": "Kaloko-Honokōhau National Historical Park",
+   "title": "Fish and ʻŌpae Trap Making with Uncle Pomai",
+   "date": "2026-12-22",
+   "time": "10:00",
+   "url": "https://www.nps.gov/planyourvisit/event-details.htm?id=146515",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "vein at KAKAʻAKO: Ladies Night",
+   "date": "2026-12-22",
+   "time": "16:30",
+   "url": "https://saltatkakaako.com/event/vein-at-kaka%ca%bbako-ladies-night/2026-12-22/",
+   "type": "community"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "<em>T. REX:</em> Extended Cut Screenings",
+   "date": "2026-12-22",
+   "time": "17:30",
+   "url": "https://www.bishopmuseum.org/calendar/t-rex-extended-cut-screenings-fall-2026/",
+   "type": "community"
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Chrisette Michele",
+   "date": "2026-12-22",
+   "time": "18:30:00",
+   "url": "https://www.ticketweb.com/event/chrisette-michele-blue-note-hawaii-tickets/14383124",
+   "type": "concert"
+  },
+  {
+   "venue": "Bishop Museum",
+   "title": "<em>T. REX:</em> Extended Cut Screenings",
+   "date": "2026-12-22",
+   "time": "19:00",
+   "url": "https://www.bishopmuseum.org/calendar/t-rex-extended-cut-screenings-fall-2026/",
+   "type": "community"
+  },
+  {
+   "venue": "SALT at Our Kakaʻako",
+   "title": "Trivia Tuesdays at Village Beer",
+   "date": "2026-12-22",
+   "time": "19:00",
+   "url": "https://saltatkakaako.com/event/trivia-tuesdays-at-village-beer/2026-12-22/",
+   "type": "community"
+  },
+  {
+   "venue": "Stan Sheriff Center",
+   "title": "Hawaii Rainbow Warriors Mens Basketball vs. Alabama State Hornets Mens Basketball",
+   "date": "2026-12-22",
+   "time": "19:00:00",
+   "url": "https://hawaiiathletics.com/calendar",
+   "type": "sports",
+   "dateTbd": true,
+   "watch": {
+    "tv": [
+     "MW+"
+    ]
+   }
+  },
+  {
+   "venue": "Blue Note Hawaii",
+   "title": "Chrisette Michele",
+   "date": "2026-12-22",
+   "time": "21:00:00",
+   "url": "https://www.ticketweb.com/event/chrisette-michele-blue-note-hawaii-tickets/14383134",
+   "type": "concert"
   }
  ]
 }
